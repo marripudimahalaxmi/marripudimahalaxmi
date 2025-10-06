@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi,I'm Mahalaxmi Marripudi-Aspiring Data Analyst👋
+I’m a **Data Enthusiast** passionate about turning data into actionable insights through analysis and visualization.
+Skilled in **Python, SQL, Advanced Excel, Tableau, and Power BI**, with a growing interest in real-world data projects and business analytics.
 
-<!--
-**marripudimahalaxmi/marripudimahalaxmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Certifications
 
-Here are some ideas to get you started:
+•**BCG Gen AI Job Simulation** – Forage
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+•**Deloitte Data Analytics Job Simulation** – Forage
+ 
+ 📊 Projects
+
+☕ **Coffee Shop Sales Analysis** – Analyzed sales patterns and customer behavior using Excel and Power BI.
+
+🏥 **Medical Appointment No-Show Analysis** – Explored patient data to identify key reasons behind appointment no-shows.
+
+🏏 **Virat Kohli Career Dashboard (Power BI)** – Created an interactive dashboard highlighting career statistics and performance trends.
+
+🛠️ Tech Stack
+
+**Python | SQL | Excel | Power BI | Tableau | Data Visualization**
+
+🌐 Connect with Me
+
+🔗 LinkedIn:https://www.linkedin.com/in/mahalaxmimarripudi/
+
